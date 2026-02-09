@@ -1,0 +1,22 @@
+arcface_flask/
+│
+├── server.py
+├── requirements.txt
+│
+├── known_faces/
+│   ├── aman/
+│   │   ├── 1.jpg
+│   │   └── 2.jpg
+│   └── abhay/
+│       └── 1.jpg
+│
+├── models/
+│   └── arcface_r100.onnx
+│
+├── encodings/
+│   └── face_embeddings.pkl
+│
+├── utils/
+│   ├── __init__.py
+│   ├── face_utils.py
+│   └── embedding_generator.py
